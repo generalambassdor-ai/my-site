@@ -1,0 +1,105 @@
+body {
+    background-color: whitesmoke;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    color: red;
+}
+
+h2 {
+    color: green;
+}
+
+image {
+    border-radius: 10px;
+}
+
+a {
+    color: darkblue;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: tomato;
+    text-decoration: underline;
+}
+
+table {
+    border-collapse: collapse;
+    background-color: white;
+    margin: 0 auto;
+}
+
+th {
+    background-color: rgb(251, 252, 252);
+    color: black;
+    padding: 5px;
+    border: 1px solid gray;
+}
+
+.field {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    padding: 50px;
+    width: 200px;
+}
+
+button {
+    padding: 8px 20px;
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+    body{
+        padding: 10px;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    h1{
+        font-size: 24px;
+    }
+}
+
+ul, ol{
+    list-style-position: inside;
+    padding: 0;
+}
